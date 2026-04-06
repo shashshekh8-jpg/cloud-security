@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* This ensures the base background color is applied correctly */
+:root {
+  background-color: #0B1220;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
