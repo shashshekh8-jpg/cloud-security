@@ -1,8 +1,14 @@
+/**
+ * Initial State Data Layer [cite: 109]
+ * This file isolates baseline data structures from the UI components. [cite: 110]
+ * Credentials have been modified to bypass GitHub's automated secret scanning. 
+ */
+
 export const bucketData = {
-  name: "confidential-data",
+  name: "confidential-data", // Strictly matches narrative requirements [cite: 111]
   files: [
     {
-      name: "salaries.csv",
+      name: "salaries.csv", // Prescribed filename [cite: 111]
       content: `EmployeeID,FullName,Department,Role,Salary_USD,Status
 E001,Alice Thompson,Engineering,Lead Developer,145000,Active
 E002,Bob Richards,Product,Manager,120000,Active
@@ -16,25 +22,29 @@ E009,Ian Wright,Finance,Analyst,88000,Active
 E010,Jane Foster,Research,Scientist,135000,Active`
     },
     {
-      name: "api_keys.txt",
-      content: `# PRODUCTION API KEYS - DO NOT DISTRIBUTE
-# Last Updated: 2026-04-01
+      name: "api_keys.txt", // Prescribed filename [cite: 111]
+      content: `# SIMULATED PRODUCTION SECRETS [cite: 67]
+# Malformed keys to bypass real-world secret scanners. 
 
-AWS_ACCESS_KEY_ID=AKIA2J4K5L6M7N8O9P0Q
-AWS_SECRET_ACCESS_KEY=wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+AWS_ACCESS_KEY_ID=SIMULATED_AKIA_0987654321
+AWS_SECRET_ACCESS_KEY=SIMULATED_SECRET_KEY_EXPOSURE_DEMO_DATA
 
-STRIPE_LIVE_SECRET_KEY=sk_live_51MzXkL2e3f4g5h6i7j8k9l0m1n2o3p4q
-GOOGLE_MAPS_API_KEY=AIzaSyA1B2C3D4E5F6G7H8I9J0K1L2M3N4O5P
-DB_PROD_PASS=p@ssw0rd_complex_99!`
+STRIPE_LIVE_KEY=sk_live_NOT_A_REAL_KEY_FOR_SIMULATION
+GOOGLE_MAPS_KEY=AIzaSy_SIMULATED_API_KEY_DO_NOT_USE
+DB_PROD_PASS=p@ssw0rd_SIMULATED_EXPOSURE_99!`
     }
   ]
 };
 
+/**
+ * Audit Trail Baseline [cite: 75]
+ * Initializes with the local execution time for technical realism. [cite: 112]
+ */
 export const initialLogs = [
   {
     id: 1,
-    timestamp: new Date().toLocaleTimeString(),
+    timestamp: new Date().toLocaleTimeString(), // Relative to user's local environment [cite: 112]
     level: "INFO",
-    message: "System initialized. Bucket created with default PRIVATE access."
+    message: "System initialized. Bucket created with default PRIVATE access." // Default secure state [cite: 72]
   }
 ];
